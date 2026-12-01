@@ -44,9 +44,7 @@
       "listId" : "verification.codelist_c921f22f",
       "providerDeclared" : false,
       "acceptsProposals" : true,
-      "entries" : {
-        "RenamedGroup" : "AC"
-      }
+      "entries" : { }
     }
   }
 }
