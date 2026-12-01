@@ -16,7 +16,7 @@
         "UrbanFabric" : "entry1:WyJjb3JpbmVfZW50cnlfaGllcmFyY2h5X2V4YW1wbGUiLCJpbGx1c3RyYXRpdmUtMSIsIkNMQyAxOTkwLTIwMTggbm9tZW5jbGF0dXJlLCBndWlkZWxpbmVzIHZlcnNpb24gMTAgKDIwMTkpIiwiMTEiXQ"
       }
     },
-    "land.corine_2018_rules_v1" : {
+    "land.corine.rules" : {
       "listId" : "corine_2018_rules_v1",
       "providerDeclared" : true,
       "acceptsProposals" : false,
@@ -2203,7 +2203,7 @@
         }
       }
     },
-    "land.igbp_modis61_rules_v1" : {
+    "land.modis.rules" : {
       "listId" : "igbp_modis61_rules_v1",
       "providerDeclared" : true,
       "acceptsProposals" : false,
@@ -3020,7 +3020,7 @@
         }
       }
     },
-    "land.worldcover_2021_rules_v1" : {
+    "land.worldcover.rules" : {
       "listId" : "worldcover_2021_rules_v1",
       "providerDeclared" : true,
       "acceptsProposals" : false,
