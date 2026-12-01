@@ -39,12 +39,6 @@
         "Umbrisol" : "UM",
         "Vertisol" : "VR"
       }
-    },
-    "verification.codelist_c921f22f" : {
-      "listId" : "verification.codelist_c921f22f",
-      "providerDeclared" : false,
-      "acceptsProposals" : true,
-      "entries" : { }
     }
   }
 }
