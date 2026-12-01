@@ -45,7 +45,7 @@
       "providerDeclared" : false,
       "acceptsProposals" : true,
       "entries" : {
-        "CheckGroup" : "AC"
+        "RenamedGroup" : "AC"
       }
     }
   }
