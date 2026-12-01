@@ -1,0 +1,17 @@
+{
+  "codelists": {
+    "taxonomy.genera": {
+      "acceptsProposals": true,
+      "entries": {},
+      "listId": "genera",
+      "providerDeclared": true
+    },
+    "taxonomy.species": {
+      "acceptsProposals": true,
+      "entries": {},
+      "listId": "species",
+      "providerDeclared": true
+    }
+  },
+  "format": 1
+}

@@ -1,0 +1,44 @@
+{
+  "codelists": {
+    "soil.groups": {
+      "acceptsProposals": false,
+      "entries": {
+        "Acrisol": "AC",
+        "Alisol": "AL",
+        "Andosol": "AN",
+        "Anthrosol": "AT",
+        "Arenosol": "AR",
+        "Calcisol": "CL",
+        "Cambisol": "CM",
+        "Chernozem": "CH",
+        "Cryosol": "CR",
+        "Durisol": "DU",
+        "Ferralsol": "FR",
+        "Fluvisol": "FL",
+        "Gleysol": "GL",
+        "Gypsisol": "GY",
+        "Histosol": "HS",
+        "Kastanozem": "KS",
+        "Leptosol": "LP",
+        "Lixisol": "LX",
+        "Luvisol": "LV",
+        "Nitisol": "NT",
+        "Phaeozem": "PH",
+        "Planosol": "PL",
+        "Plinthosol": "PT",
+        "Podzol": "PZ",
+        "Regosol": "RG",
+        "Retisol": "RT",
+        "Solonchak": "SC",
+        "Solonetz": "SN",
+        "Stagnosol": "ST",
+        "Technosol": "TC",
+        "Umbrisol": "UM",
+        "Vertisol": "VR"
+      },
+      "listId": "groups",
+      "providerDeclared": true
+    }
+  },
+  "format": 1
+}

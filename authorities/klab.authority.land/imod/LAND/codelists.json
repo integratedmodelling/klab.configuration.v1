@@ -1,0 +1,20 @@
+{
+  "codelists": {
+    "land.corine": {
+      "acceptsProposals": false,
+      "entries": {
+        "ArtificialSurfaces": "entry1:WyJjb3JpbmVfZW50cnlfaGllcmFyY2h5X2V4YW1wbGUiLCJpbGx1c3RyYXRpdmUtMSIsIkNMQyAxOTkwLTIwMTggbm9tZW5jbGF0dXJlLCBndWlkZWxpbmVzIHZlcnNpb24gMTAgKDIwMTkpIiwiMSJd",
+        "BroadLeavedForest": "entry1:WyJjb3JpbmVfZW50cnlfaGllcmFyY2h5X2V4YW1wbGUiLCJpbGx1c3RyYXRpdmUtMSIsIkNMQyAxOTkwLTIwMTggbm9tZW5jbGF0dXJlLCBndWlkZWxpbmVzIHZlcnNpb24gMTAgKDIwMTkpIiwiMzExIl0",
+        "ConiferousForest": "entry1:WyJjb3JpbmVfZW50cnlfaGllcmFyY2h5X2V4YW1wbGUiLCJpbGx1c3RyYXRpdmUtMSIsIkNMQyAxOTkwLTIwMTggbm9tZW5jbGF0dXJlLCBndWlkZWxpbmVzIHZlcnNpb24gMTAgKDIwMTkpIiwiMzEyIl0",
+        "ContinuousUrbanFabric": "entry1:WyJjb3JpbmVfZW50cnlfaGllcmFyY2h5X2V4YW1wbGUiLCJpbGx1c3RyYXRpdmUtMSIsIkNMQyAxOTkwLTIwMTggbm9tZW5jbGF0dXJlLCBndWlkZWxpbmVzIHZlcnNpb24gMTAgKDIwMTkpIiwiMTExIl0",
+        "DiscontinuousUrbanFabric": "entry1:WyJjb3JpbmVfZW50cnlfaGllcmFyY2h5X2V4YW1wbGUiLCJpbGx1c3RyYXRpdmUtMSIsIkNMQyAxOTkwLTIwMTggbm9tZW5jbGF0dXJlLCBndWlkZWxpbmVzIHZlcnNpb24gMTAgKDIwMTkpIiwiMTEyIl0",
+        "Forest": "entry1:WyJjb3JpbmVfZW50cnlfaGllcmFyY2h5X2V4YW1wbGUiLCJpbGx1c3RyYXRpdmUtMSIsIkNMQyAxOTkwLTIwMTggbm9tZW5jbGF0dXJlLCBndWlkZWxpbmVzIHZlcnNpb24gMTAgKDIwMTkpIiwiMzEiXQ",
+        "ForestAndSeminaturalAreas": "entry1:WyJjb3JpbmVfZW50cnlfaGllcmFyY2h5X2V4YW1wbGUiLCJpbGx1c3RyYXRpdmUtMSIsIkNMQyAxOTkwLTIwMTggbm9tZW5jbGF0dXJlLCBndWlkZWxpbmVzIHZlcnNpb24gMTAgKDIwMTkpIiwiMyJd",
+        "UrbanFabric": "entry1:WyJjb3JpbmVfZW50cnlfaGllcmFyY2h5X2V4YW1wbGUiLCJpbGx1c3RyYXRpdmUtMSIsIkNMQyAxOTkwLTIwMTggbm9tZW5jbGF0dXJlLCBndWlkZWxpbmVzIHZlcnNpb24gMTAgKDIwMTkpIiwiMTEiXQ"
+      },
+      "listId": "corine_entry_hierarchy_example",
+      "providerDeclared": true
+    }
+  },
+  "format": 1
+}
