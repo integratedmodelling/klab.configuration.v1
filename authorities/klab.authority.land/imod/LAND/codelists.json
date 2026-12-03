@@ -69,11 +69,11 @@
       "definitions" : {
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTExIl0" : {
           "schemaVersion" : 2,
-          "composition" : "landcover:ContinuousCoverage(landcover:ImperviousSurface)",
+          "composition" : "land:ContinuousCoverage(land:ImperviousSurface)",
           "participants" : [ {
             "id" : "patch",
             "path" : [ ],
-            "bearer" : "landcover:CoverPatch"
+            "bearer" : "land:CoverPatch"
           } ],
           "profiles" : [ ],
           "criteria" : {
@@ -84,7 +84,7 @@
               "kind" : "qualification",
               "participant" : "patch",
               "type" : "ATTRIBUTE",
-              "predicate" : "landcover:ResidentialFabric",
+              "predicate" : "land:ResidentialFabric",
               "present" : true,
               "support" : {
                 "space" : "reference-patch",
@@ -94,7 +94,7 @@
             }, {
               "kind" : "constraint",
               "participant" : "patch",
-              "observable" : "landcover:ImperviousFraction",
+              "observable" : "land:ImperviousFraction",
               "unit" : "1",
               "minimum" : 0.8,
               "minimumInclusive" : false,
@@ -114,12 +114,12 @@
           }
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTEyIl0" : {
-          "composition" : "landcover:DiscontinuousCoverage(landcover:ImperviousSurface)",
+          "composition" : "land:DiscontinuousCoverage(land:ImperviousSurface)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:ResidentialFabric",
+              "predicate" : "land:ResidentialFabric",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -133,7 +133,7 @@
               "maximumInclusive" : true,
               "minimum" : 0.3,
               "minimumInclusive" : true,
-              "observable" : "landcover:ImperviousFraction",
+              "observable" : "land:ImperviousFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -147,7 +147,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -160,11 +160,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTI0Il0" : {
-          "composition" : "landcover:ArealCoverage(landcover:TransportInfrastructure)",
+          "composition" : "land:ArealCoverage(land:TransportInfrastructure)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:AirTransport",
+            "predicate" : "land:AirTransport",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -174,7 +174,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -187,12 +187,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTIxIl0" : {
-          "composition" : "landcover:DominantCover(landcover:ArtificialSurface)",
+          "composition" : "land:DominantCover(land:ArtificialSurface)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:IndustrialUse",
+              "predicate" : "land:IndustrialUse",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -203,7 +203,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:CommercialUse",
+              "predicate" : "land:CommercialUse",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -214,7 +214,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:PublicServiceUse",
+              "predicate" : "land:PublicServiceUse",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -228,7 +228,7 @@
             "operator" : "ANY"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -241,13 +241,13 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTIyIl0" : {
-          "composition" : "landcover:LinearNetwork(landcover:TransportInfrastructure)",
+          "composition" : "land:LinearNetwork(land:TransportInfrastructure)",
           "criteria" : {
             "children" : [ {
               "children" : [ {
                 "kind" : "qualification",
                 "participant" : "patch",
-                "predicate" : "landcover:RoadTransport",
+                "predicate" : "land:RoadTransport",
                 "present" : true,
                 "support" : {
                   "aggregation" : "patch-character",
@@ -258,7 +258,7 @@
               }, {
                 "kind" : "qualification",
                 "participant" : "patch",
-                "predicate" : "landcover:RailTransport",
+                "predicate" : "land:RailTransport",
                 "present" : true,
                 "support" : {
                   "aggregation" : "patch-character",
@@ -276,7 +276,7 @@
               "maximumInclusive" : false,
               "minimum" : 100.0,
               "minimumInclusive" : true,
-              "observable" : "landcover:MappedCorridorWidth",
+              "observable" : "land:MappedCorridorWidth",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "mapped-corridor-width",
@@ -290,7 +290,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -303,11 +303,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTIzIl0" : {
-          "composition" : "landcover:ArealCoverage(landcover:TransportInfrastructure)",
+          "composition" : "land:ArealCoverage(land:TransportInfrastructure)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:WaterTransport",
+            "predicate" : "land:WaterTransport",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -317,7 +317,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -330,11 +330,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTMxIl0" : {
-          "composition" : "landcover:ExcavatedCoverage(landcover:EarthMaterial)",
+          "composition" : "land:ExcavatedCoverage(land:EarthMaterial)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:MineralExtraction",
+            "predicate" : "land:MineralExtraction",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -344,7 +344,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -357,11 +357,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTMyIl0" : {
-          "composition" : "landcover:DepositedCoverage(landcover:DiscardedMaterial)",
+          "composition" : "land:DepositedCoverage(land:DiscardedMaterial)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:WasteDisposal",
+            "predicate" : "land:WasteDisposal",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -371,7 +371,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -384,11 +384,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTMzIl0" : {
-          "composition" : "landcover:ChangingCoverage(landcover:ArtificialSurface)",
+          "composition" : "land:ChangingCoverage(land:ArtificialSurface)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:UnderConstruction",
+            "predicate" : "land:UnderConstruction",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -398,7 +398,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -411,11 +411,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTQxIl0" : {
-          "composition" : "landcover:DominantCover(landcover:Vegetation)",
+          "composition" : "land:DominantCover(land:Vegetation)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:UrbanGreenSpace",
+            "predicate" : "land:UrbanGreenSpace",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -425,7 +425,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -438,12 +438,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTQyIl0" : {
-          "composition" : "landcover:ArealCoverage(landcover:SurfaceComponent)",
+          "composition" : "land:ArealCoverage(land:SurfaceComponent)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:SportUse",
+              "predicate" : "land:SportUse",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -454,7 +454,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:LeisureUse",
+              "predicate" : "land:LeisureUse",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -468,7 +468,7 @@
             "operator" : "ANY"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -481,11 +481,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjExIl0" : {
-          "composition" : "landcover:ManagedParcels(landcover:ArableLand)",
+          "composition" : "land:ManagedParcels(land:ArableLand)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:RainfedCultivation",
+            "predicate" : "land:RainfedCultivation",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -495,7 +495,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -508,12 +508,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjEyIl0" : {
-          "composition" : "landcover:ManagedParcels(landcover:ArableLand)",
+          "composition" : "land:ManagedParcels(land:ArableLand)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:RegularIrrigation",
+              "predicate" : "land:RegularIrrigation",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -524,7 +524,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:FixedIrrigationWorks",
+              "predicate" : "land:FixedIrrigationWorks",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -538,7 +538,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -551,11 +551,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjEzIl0" : {
-          "composition" : "landcover:SeasonalAlternation(landcover:InundatedGround,landcover:ExposedGround)",
+          "composition" : "land:SeasonalAlternation(land:InundatedGround,land:ExposedGround)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:PaddyRiceCultivation",
+            "predicate" : "land:PaddyRiceCultivation",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -565,7 +565,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -578,14 +578,14 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjIxIl0" : {
-          "composition" : "landcover:PlantedStand(landcover:Grapevine)",
+          "composition" : "land:PlantedStand(land:Grapevine)",
           "criteria" : {
             "kind" : "constraint",
             "maximum" : null,
             "maximumInclusive" : false,
             "minimum" : 0.5,
             "minimumInclusive" : false,
-            "observable" : "landcover:VineParcelFraction",
+            "observable" : "land:VineParcelFraction",
             "participant" : "patch",
             "support" : {
               "aggregation" : "area-fraction",
@@ -595,7 +595,7 @@
             "unit" : "1"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -608,12 +608,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjIyIl0" : {
-          "composition" : "landcover:PlantedStand(landcover:FruitCrop)",
+          "composition" : "land:PlantedStand(land:FruitCrop)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:FruitProduction",
+              "predicate" : "land:FruitProduction",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -627,7 +627,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.5,
               "minimumInclusive" : true,
-              "observable" : "landcover:FruitParcelFraction",
+              "observable" : "land:FruitParcelFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -641,7 +641,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -654,14 +654,14 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjIzIl0" : {
-          "composition" : "landcover:PlantedStand(landcover:CultivatedOlive)",
+          "composition" : "land:PlantedStand(land:CultivatedOlive)",
           "criteria" : {
             "kind" : "constraint",
             "maximum" : null,
             "maximumInclusive" : false,
             "minimum" : 0.5,
             "minimumInclusive" : false,
-            "observable" : "landcover:OliveParcelFraction",
+            "observable" : "land:OliveParcelFraction",
             "participant" : "patch",
             "support" : {
               "aggregation" : "area-fraction",
@@ -671,7 +671,7 @@
             "unit" : "1"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -684,12 +684,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjMxIl0" : {
-          "composition" : "landcover:PersistentCoverage(landcover:Graminoid)",
+          "composition" : "land:PersistentCoverage(land:Graminoid)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:GrazingUse",
+              "predicate" : "land:GrazingUse",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -700,7 +700,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:ForageMowing",
+              "predicate" : "land:ForageMowing",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -711,7 +711,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:StrongHumanDisturbance",
+              "predicate" : "land:StrongHumanDisturbance",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -725,7 +725,7 @@
             "operator" : "ANY"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -738,12 +738,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjQ0Il0" : {
-          "composition" : "landcover:OverstoreyAbove(landcover:ForestryTree,landcover:AgriculturalLand)",
+          "composition" : "land:OverstoreyAbove(land:ForestryTree,land:AgriculturalLand)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:AgroforestryManagement",
+              "predicate" : "land:AgroforestryManagement",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -755,7 +755,7 @@
               "children" : [ {
                 "kind" : "qualification",
                 "participant" : "patch",
-                "predicate" : "landcover:ArableCultivation",
+                "predicate" : "land:ArableCultivation",
                 "present" : true,
                 "support" : {
                   "aggregation" : "patch-character",
@@ -766,7 +766,7 @@
               }, {
                 "kind" : "qualification",
                 "participant" : "patch",
-                "predicate" : "landcover:GrazingUse",
+                "predicate" : "land:GrazingUse",
                 "present" : true,
                 "support" : {
                   "aggregation" : "patch-character",
@@ -784,7 +784,7 @@
               "maximumInclusive" : true,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:TreeFraction",
+              "observable" : "land:TreeFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -798,7 +798,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -811,14 +811,14 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjQxIl0" : {
-          "composition" : "landcover:WithinParcelMixture(landcover:AnnualCrop,landcover:PerennialCrop)",
+          "composition" : "land:WithinParcelMixture(land:AnnualCrop,land:PerennialCrop)",
           "criteria" : {
             "kind" : "constraint",
             "maximum" : null,
             "maximumInclusive" : false,
             "minimum" : 0.5,
             "minimumInclusive" : false,
-            "observable" : "landcover:AnnualCropFraction",
+            "observable" : "land:AnnualCropFraction",
             "participant" : "patch",
             "support" : {
               "aggregation" : "area-fraction",
@@ -828,7 +828,7 @@
             "unit" : "1"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -841,7 +841,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjQyIl0" : {
-          "composition" : "landcover:ParcelMosaic(landcover:AgriculturalLand)",
+          "composition" : "land:ParcelMosaic(land:AgriculturalLand)",
           "criteria" : {
             "children" : [ {
               "children" : [ {
@@ -852,7 +852,7 @@
                     "maximumInclusive" : false,
                     "minimum" : 0,
                     "minimumInclusive" : false,
-                    "observable" : "landcover:ArableParcelFraction",
+                    "observable" : "land:ArableParcelFraction",
                     "participant" : "patch",
                     "support" : {
                       "aggregation" : "area-fraction",
@@ -866,7 +866,7 @@
                     "maximumInclusive" : false,
                     "minimum" : 0,
                     "minimumInclusive" : false,
-                    "observable" : "landcover:PastureParcelFraction",
+                    "observable" : "land:PastureParcelFraction",
                     "participant" : "patch",
                     "support" : {
                       "aggregation" : "area-fraction",
@@ -880,7 +880,7 @@
                     "maximumInclusive" : false,
                     "minimum" : 0,
                     "minimumInclusive" : false,
-                    "observable" : "landcover:PermanentCropParcelFraction",
+                    "observable" : "land:PermanentCropParcelFraction",
                     "participant" : "patch",
                     "support" : {
                       "aggregation" : "area-fraction",
@@ -898,7 +898,7 @@
                   "maximumInclusive" : true,
                   "minimum" : null,
                   "minimumInclusive" : false,
-                  "observable" : "landcover:LargestCultivationTypeFraction",
+                  "observable" : "land:LargestCultivationTypeFraction",
                   "participant" : "patch",
                   "support" : {
                     "aggregation" : "area-fraction",
@@ -917,7 +917,7 @@
                   "maximumInclusive" : true,
                   "minimum" : 0,
                   "minimumInclusive" : true,
-                  "observable" : "landcover:ArableParcelFraction",
+                  "observable" : "land:ArableParcelFraction",
                   "participant" : "patch",
                   "support" : {
                     "aggregation" : "area-fraction",
@@ -931,7 +931,7 @@
                   "maximumInclusive" : true,
                   "minimum" : 0,
                   "minimumInclusive" : true,
-                  "observable" : "landcover:PastureParcelFraction",
+                  "observable" : "land:PastureParcelFraction",
                   "participant" : "patch",
                   "support" : {
                     "aggregation" : "area-fraction",
@@ -946,7 +946,7 @@
                     "maximumInclusive" : false,
                     "minimum" : 0,
                     "minimumInclusive" : false,
-                    "observable" : "landcover:VineParcelFraction",
+                    "observable" : "land:VineParcelFraction",
                     "participant" : "patch",
                     "support" : {
                       "aggregation" : "area-fraction",
@@ -960,7 +960,7 @@
                     "maximumInclusive" : false,
                     "minimum" : 0,
                     "minimumInclusive" : false,
-                    "observable" : "landcover:FruitParcelFraction",
+                    "observable" : "land:FruitParcelFraction",
                     "participant" : "patch",
                     "support" : {
                       "aggregation" : "area-fraction",
@@ -974,7 +974,7 @@
                     "maximumInclusive" : false,
                     "minimum" : 0,
                     "minimumInclusive" : false,
-                    "observable" : "landcover:OliveParcelFraction",
+                    "observable" : "land:OliveParcelFraction",
                     "participant" : "patch",
                     "support" : {
                       "aggregation" : "area-fraction",
@@ -1000,7 +1000,7 @@
               "maximumInclusive" : true,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:NaturalPatchFraction",
+              "observable" : "land:NaturalPatchFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -1014,7 +1014,7 @@
               "maximumInclusive" : false,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:HouseAndHutFraction",
+              "observable" : "land:HouseAndHutFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -1028,7 +1028,7 @@
               "maximumInclusive" : true,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:VineParcelFraction",
+              "observable" : "land:VineParcelFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -1042,7 +1042,7 @@
               "maximumInclusive" : false,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:FruitParcelFraction",
+              "observable" : "land:FruitParcelFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -1056,7 +1056,7 @@
               "maximumInclusive" : true,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:OliveParcelFraction",
+              "observable" : "land:OliveParcelFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -1070,7 +1070,7 @@
               "maximumInclusive" : false,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:LargestComponentParcelArea",
+              "observable" : "land:LargestComponentParcelArea",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "maximum-parcel-area",
@@ -1084,7 +1084,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1097,7 +1097,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjQzIl0" : {
-          "composition" : "landcover:ParcelMosaic(landcover:AgriculturalLand,landcover:NaturalCover)",
+          "composition" : "land:ParcelMosaic(land:AgriculturalLand,land:NaturalCover)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -1105,7 +1105,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.25,
               "minimumInclusive" : false,
-              "observable" : "landcover:NaturalPatchFraction",
+              "observable" : "land:NaturalPatchFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -1119,7 +1119,7 @@
               "maximumInclusive" : false,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:LargestComponentParcelArea",
+              "observable" : "land:LargestComponentParcelArea",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "maximum-parcel-area",
@@ -1133,7 +1133,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1146,7 +1146,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzExIl0" : {
-          "composition" : "landcover:DominantCover(landcover:BroadleavedTree)",
+          "composition" : "land:DominantCover(land:BroadleavedTree)",
           "criteria" : {
             "children" : [ {
               "children" : [ {
@@ -1156,7 +1156,7 @@
                   "maximumInclusive" : false,
                   "minimum" : 0.3,
                   "minimumInclusive" : false,
-                  "observable" : "landcover:TreeFraction",
+                  "observable" : "land:TreeFraction",
                   "participant" : "patch",
                   "support" : {
                     "aggregation" : "area-fraction",
@@ -1168,7 +1168,7 @@
                   "children" : [ {
                     "kind" : "qualification",
                     "participant" : "patch",
-                    "predicate" : "landcover:Plantation",
+                    "predicate" : "land:Plantation",
                     "present" : true,
                     "support" : {
                       "aggregation" : "patch-character",
@@ -1182,7 +1182,7 @@
                     "maximumInclusive" : false,
                     "minimum" : 500.0,
                     "minimumInclusive" : true,
-                    "observable" : "landcover:TreeStemDensity",
+                    "observable" : "land:TreeStemDensity",
                     "participant" : "patch",
                     "support" : {
                       "aggregation" : "stems-per-area",
@@ -1204,7 +1204,7 @@
                 "maximumInclusive" : false,
                 "minimum" : 5,
                 "minimumInclusive" : true,
-                "observable" : "landcover:CanopyHeight",
+                "observable" : "land:CanopyHeight",
                 "participant" : "patch",
                 "support" : {
                   "aggregation" : "tree-stratum-height",
@@ -1222,7 +1222,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.75,
               "minimumInclusive" : false,
-              "observable" : "landcover:BroadleafCrownShare",
+              "observable" : "land:BroadleafCrownShare",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "share-of-tree-canopy",
@@ -1236,7 +1236,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1249,7 +1249,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzEyIl0" : {
-          "composition" : "landcover:DominantCover(landcover:ConiferTree)",
+          "composition" : "land:DominantCover(land:ConiferTree)",
           "criteria" : {
             "children" : [ {
               "children" : [ {
@@ -1259,7 +1259,7 @@
                   "maximumInclusive" : false,
                   "minimum" : 0.3,
                   "minimumInclusive" : false,
-                  "observable" : "landcover:TreeFraction",
+                  "observable" : "land:TreeFraction",
                   "participant" : "patch",
                   "support" : {
                     "aggregation" : "area-fraction",
@@ -1271,7 +1271,7 @@
                   "children" : [ {
                     "kind" : "qualification",
                     "participant" : "patch",
-                    "predicate" : "landcover:Plantation",
+                    "predicate" : "land:Plantation",
                     "present" : true,
                     "support" : {
                       "aggregation" : "patch-character",
@@ -1285,7 +1285,7 @@
                     "maximumInclusive" : false,
                     "minimum" : 500.0,
                     "minimumInclusive" : true,
-                    "observable" : "landcover:TreeStemDensity",
+                    "observable" : "land:TreeStemDensity",
                     "participant" : "patch",
                     "support" : {
                       "aggregation" : "stems-per-area",
@@ -1307,7 +1307,7 @@
                 "maximumInclusive" : false,
                 "minimum" : 5,
                 "minimumInclusive" : true,
-                "observable" : "landcover:CanopyHeight",
+                "observable" : "land:CanopyHeight",
                 "participant" : "patch",
                 "support" : {
                   "aggregation" : "tree-stratum-height",
@@ -1325,7 +1325,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.75,
               "minimumInclusive" : false,
-              "observable" : "landcover:ConiferCrownShare",
+              "observable" : "land:ConiferCrownShare",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "share-of-tree-canopy",
@@ -1339,7 +1339,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1352,7 +1352,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzEzIl0" : {
-          "composition" : "landcover:ArealCoverage(landcover:BroadleavedTree,landcover:ConiferTree)",
+          "composition" : "land:ArealCoverage(land:BroadleavedTree,land:ConiferTree)",
           "criteria" : {
             "children" : [ {
               "children" : [ {
@@ -1362,7 +1362,7 @@
                   "maximumInclusive" : false,
                   "minimum" : 0.3,
                   "minimumInclusive" : false,
-                  "observable" : "landcover:TreeFraction",
+                  "observable" : "land:TreeFraction",
                   "participant" : "patch",
                   "support" : {
                     "aggregation" : "area-fraction",
@@ -1374,7 +1374,7 @@
                   "children" : [ {
                     "kind" : "qualification",
                     "participant" : "patch",
-                    "predicate" : "landcover:Plantation",
+                    "predicate" : "land:Plantation",
                     "present" : true,
                     "support" : {
                       "aggregation" : "patch-character",
@@ -1388,7 +1388,7 @@
                     "maximumInclusive" : false,
                     "minimum" : 500.0,
                     "minimumInclusive" : true,
-                    "observable" : "landcover:TreeStemDensity",
+                    "observable" : "land:TreeStemDensity",
                     "participant" : "patch",
                     "support" : {
                       "aggregation" : "stems-per-area",
@@ -1410,7 +1410,7 @@
                 "maximumInclusive" : false,
                 "minimum" : 5,
                 "minimumInclusive" : true,
-                "observable" : "landcover:CanopyHeight",
+                "observable" : "land:CanopyHeight",
                 "participant" : "patch",
                 "support" : {
                   "aggregation" : "tree-stratum-height",
@@ -1428,7 +1428,7 @@
               "maximumInclusive" : true,
               "minimum" : 0.25,
               "minimumInclusive" : true,
-              "observable" : "landcover:BroadleafCrownShare",
+              "observable" : "land:BroadleafCrownShare",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "share-of-tree-canopy",
@@ -1442,7 +1442,7 @@
               "maximumInclusive" : true,
               "minimum" : 0.25,
               "minimumInclusive" : true,
-              "observable" : "landcover:ConiferCrownShare",
+              "observable" : "land:ConiferCrownShare",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "share-of-tree-canopy",
@@ -1456,7 +1456,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1469,12 +1469,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzI0Il0" : {
-          "composition" : "landcover:ChangingCoverage(landcover:WoodyVegetation)",
+          "composition" : "land:ChangingCoverage(land:WoodyVegetation)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:WoodlandRecovery",
+              "predicate" : "land:WoodlandRecovery",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -1485,7 +1485,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:WoodlandDegradation",
+              "predicate" : "land:WoodlandDegradation",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -1499,7 +1499,7 @@
             "operator" : "ANY"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1512,7 +1512,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzIxIl0" : {
-          "composition" : "landcover:DominantCover(landcover:NaturalHerb)",
+          "composition" : "land:DominantCover(land:NaturalHerb)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -1520,7 +1520,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.5,
               "minimumInclusive" : true,
-              "observable" : "landcover:HerbFraction",
+              "observable" : "land:HerbFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -1534,7 +1534,7 @@
               "maximumInclusive" : true,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:HerbHeight",
+              "observable" : "land:HerbHeight",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "herb-stratum-height",
@@ -1545,7 +1545,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:LowHumanInfluence",
+              "predicate" : "land:LowHumanInfluence",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -1556,7 +1556,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:LowProductivity",
+              "predicate" : "land:LowProductivity",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -1570,7 +1570,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1583,11 +1583,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzIyIl0" : {
-          "composition" : "landcover:ContinuousCoverage(landcover:DwarfShrub)",
+          "composition" : "land:ContinuousCoverage(land:DwarfShrub)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:ClimaxScrub",
+            "predicate" : "land:ClimaxScrub",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -1597,7 +1597,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1610,11 +1610,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzIzIl0" : {
-          "composition" : "landcover:DominantCover(landcover:SclerophyllousShrub)",
+          "composition" : "land:DominantCover(land:SclerophyllousShrub)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:ClimaxScrub",
+            "predicate" : "land:ClimaxScrub",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -1624,7 +1624,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1637,12 +1637,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzM0Il0" : {
-          "composition" : "landcover:ChangingCoverage(landcover:WoodyVegetation)",
+          "composition" : "land:ChangingCoverage(land:WoodyVegetation)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:VisibleBurnScar",
+              "predicate" : "land:VisibleBurnScar",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -1656,7 +1656,7 @@
               "maximumInclusive" : true,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:TimeSinceFire",
+              "observable" : "land:TimeSinceFire",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "time-since-last-fire",
@@ -1670,7 +1670,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1683,12 +1683,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzM1Il0" : {
-          "composition" : "landcover:DominantCover(landcover:SnowOrIce)",
+          "composition" : "land:DominantCover(land:SnowOrIce)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:Perennial",
+              "predicate" : "land:Perennial",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -1702,7 +1702,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.5,
               "minimumInclusive" : true,
-              "observable" : "landcover:PerennialSnowIceFraction",
+              "observable" : "land:PerennialSnowIceFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "annual-minimum-area-fraction",
@@ -1716,7 +1716,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1729,7 +1729,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzMxIl0" : {
-          "composition" : "landcover:ArealCoverage(landcover:LooseMineral)",
+          "composition" : "land:ArealCoverage(land:LooseMineral)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -1737,7 +1737,7 @@
               "maximumInclusive" : true,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:VegetationFraction",
+              "observable" : "land:VegetationFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -1748,7 +1748,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:NaturalSedimentLandform",
+              "predicate" : "land:NaturalSedimentLandform",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -1762,7 +1762,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1775,7 +1775,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzMyIl0" : {
-          "composition" : "landcover:ArealCoverage(landcover:Rock)",
+          "composition" : "land:ArealCoverage(land:Rock)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -1783,7 +1783,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.9,
               "minimumInclusive" : true,
-              "observable" : "landcover:RockFraction",
+              "observable" : "land:RockFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -1797,7 +1797,7 @@
               "maximumInclusive" : false,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:VegetationFraction",
+              "observable" : "land:VegetationFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -1811,7 +1811,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1824,7 +1824,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzMzIl0" : {
-          "composition" : "landcover:DiscontinuousCoverage(landcover:Vegetation)",
+          "composition" : "land:DiscontinuousCoverage(land:Vegetation)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -1832,7 +1832,7 @@
               "maximumInclusive" : true,
               "minimum" : 0.1,
               "minimumInclusive" : true,
-              "observable" : "landcover:VegetationFraction",
+              "observable" : "land:VegetationFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -1843,7 +1843,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:NaturallyExposedGround",
+              "predicate" : "land:NaturallyExposedGround",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -1857,7 +1857,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1870,12 +1870,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiNDExIl0" : {
-          "composition" : "landcover:DominantCover(landcover:WetlandHerb)",
+          "composition" : "land:DominantCover(land:WetlandHerb)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:InlandSetting",
+              "predicate" : "land:InlandSetting",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -1886,7 +1886,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:Waterlogged",
+              "predicate" : "land:Waterlogged",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -1897,7 +1897,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:FloodProne",
+              "predicate" : "land:FloodProne",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -1911,7 +1911,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1924,11 +1924,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiNDEyIl0" : {
-          "composition" : "landcover:ArealCoverage(landcover:Peat)",
+          "composition" : "land:ArealCoverage(land:Peat)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:MireOrigin",
+            "predicate" : "land:MireOrigin",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -1938,7 +1938,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1951,12 +1951,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiNDIxIl0" : {
-          "composition" : "landcover:ArealCoverage(landcover:SaltTolerantVegetation)",
+          "composition" : "land:ArealCoverage(land:SaltTolerantVegetation)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:CoastalSetting",
+              "predicate" : "land:CoastalSetting",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -1967,7 +1967,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:SeaFloodProne",
+              "predicate" : "land:SeaFloodProne",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -1981,7 +1981,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -1994,11 +1994,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiNDIyIl0" : {
-          "composition" : "landcover:ImpoundedBasins(landcover:SalineWater)",
+          "composition" : "land:ImpoundedBasins(land:SalineWater)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:SaltEvaporationUse",
+            "predicate" : "land:SaltEvaporationUse",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -2008,7 +2008,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2021,11 +2021,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiNDIzIl0" : {
-          "composition" : "landcover:TidalAlternation(landcover:InundatedGround,landcover:ExposedGround)",
+          "composition" : "land:TidalAlternation(land:InundatedGround,land:ExposedGround)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:IntertidalFlat",
+            "predicate" : "land:IntertidalFlat",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -2035,7 +2035,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2048,14 +2048,14 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiNTExIl0" : {
-          "composition" : "landcover:LinearChannel(landcover:FlowingWater)",
+          "composition" : "land:LinearChannel(land:FlowingWater)",
           "criteria" : {
             "kind" : "constraint",
             "maximum" : null,
             "maximumInclusive" : false,
             "minimum" : 100.0,
             "minimumInclusive" : true,
-            "observable" : "landcover:MappedCorridorWidth",
+            "observable" : "land:MappedCorridorWidth",
             "participant" : "patch",
             "support" : {
               "aggregation" : "mapped-corridor-width",
@@ -2065,7 +2065,7 @@
             "unit" : "m"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2078,12 +2078,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiNTEyIl0" : {
-          "composition" : "landcover:ArealCoverage(landcover:StandingWater)",
+          "composition" : "land:ArealCoverage(land:StandingWater)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:InlandSetting",
+              "predicate" : "land:InlandSetting",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -2094,7 +2094,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:WaterPresentMostOfYear",
+              "predicate" : "land:WaterPresentMostOfYear",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -2108,7 +2108,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2121,11 +2121,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiNTIxIl0" : {
-          "composition" : "landcover:BarrierEnclosedWater(landcover:SalineWater)",
+          "composition" : "land:BarrierEnclosedWater(land:SalineWater)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:CoastalSetting",
+            "predicate" : "land:CoastalSetting",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -2135,7 +2135,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2148,11 +2148,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiNTIyIl0" : {
-          "composition" : "landcover:TidalChannel(landcover:FlowingWater)",
+          "composition" : "land:TidalChannel(land:FlowingWater)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:RiverMouth",
+            "predicate" : "land:RiverMouth",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -2162,7 +2162,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2175,11 +2175,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiNTIzIl0" : {
-          "composition" : "landcover:ArealCoverage(landcover:MarineWater)",
+          "composition" : "land:ArealCoverage(land:MarineWater)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:SeawardOfLowWater",
+            "predicate" : "land:SeawardOfLowWater",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -2189,7 +2189,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2228,7 +2228,7 @@
       },
       "definitions" : {
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMSJd" : {
-          "composition" : "landcover:DominantCover(landcover:EvergreenNeedleleafTree)",
+          "composition" : "land:DominantCover(land:EvergreenNeedleleafTree)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -2236,7 +2236,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.6,
               "minimumInclusive" : false,
-              "observable" : "landcover:TreeFraction",
+              "observable" : "land:TreeFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -2250,7 +2250,7 @@
               "maximumInclusive" : false,
               "minimum" : 2,
               "minimumInclusive" : false,
-              "observable" : "landcover:CanopyHeight",
+              "observable" : "land:CanopyHeight",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "tree-stratum-height",
@@ -2264,7 +2264,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2277,14 +2277,14 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMTAiXQ" : {
-          "composition" : "landcover:DominantCover(landcover:AnnualHerb)",
+          "composition" : "land:DominantCover(land:AnnualHerb)",
           "criteria" : {
             "kind" : "constraint",
             "maximum" : 2,
             "maximumInclusive" : false,
             "minimum" : null,
             "minimumInclusive" : false,
-            "observable" : "landcover:HerbHeight",
+            "observable" : "land:HerbHeight",
             "participant" : "patch",
             "support" : {
               "aggregation" : "herb-stratum-height",
@@ -2294,7 +2294,7 @@
             "unit" : "m"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2307,12 +2307,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMTEiXQ" : {
-          "composition" : "landcover:ArealCoverage(landcover:SurfaceWater,landcover:Vegetation)",
+          "composition" : "land:ArealCoverage(land:SurfaceWater,land:Vegetation)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:PermanentlyInundated",
+              "predicate" : "land:PermanentlyInundated",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -2326,7 +2326,7 @@
               "maximumInclusive" : true,
               "minimum" : 0.3,
               "minimumInclusive" : true,
-              "observable" : "landcover:WaterFraction",
+              "observable" : "land:WaterFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -2340,7 +2340,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.1,
               "minimumInclusive" : false,
-              "observable" : "landcover:VegetationFraction",
+              "observable" : "land:VegetationFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -2354,7 +2354,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2367,14 +2367,14 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMTIiXQ" : {
-          "composition" : "landcover:ArealCoverage(landcover:Cropland)",
+          "composition" : "land:ArealCoverage(land:Cropland)",
           "criteria" : {
             "kind" : "constraint",
             "maximum" : null,
             "maximumInclusive" : false,
             "minimum" : 0.6,
             "minimumInclusive" : true,
-            "observable" : "landcover:CroplandFraction",
+            "observable" : "land:CroplandFraction",
             "participant" : "patch",
             "support" : {
               "aggregation" : "area-fraction",
@@ -2384,7 +2384,7 @@
             "unit" : "1"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2397,14 +2397,14 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMTMiXQ" : {
-          "composition" : "landcover:ArealCoverage(landcover:ImperviousSurface)",
+          "composition" : "land:ArealCoverage(land:ImperviousSurface)",
           "criteria" : {
             "kind" : "constraint",
             "maximum" : null,
             "maximumInclusive" : false,
             "minimum" : 0.3,
             "minimumInclusive" : true,
-            "observable" : "landcover:ImperviousFraction",
+            "observable" : "land:ImperviousFraction",
             "participant" : "patch",
             "support" : {
               "aggregation" : "area-fraction",
@@ -2414,7 +2414,7 @@
             "unit" : "1"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2427,7 +2427,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMTQiXQ" : {
-          "composition" : "landcover:ParcelMosaic(landcover:Cropland,landcover:NaturalVegetation)",
+          "composition" : "land:ParcelMosaic(land:Cropland,land:NaturalVegetation)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -2435,7 +2435,7 @@
               "maximumInclusive" : true,
               "minimum" : 0.4,
               "minimumInclusive" : true,
-              "observable" : "landcover:CroplandFraction",
+              "observable" : "land:CroplandFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -2446,7 +2446,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:FineGrainedCultivation",
+              "predicate" : "land:FineGrainedCultivation",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -2460,7 +2460,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2473,7 +2473,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMTUiXQ" : {
-          "composition" : "landcover:ArealCoverage(landcover:SnowOrIce)",
+          "composition" : "land:ArealCoverage(land:SnowOrIce)",
           "criteria" : {
             "condition" : {
               "kind" : "constraint",
@@ -2481,7 +2481,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.6,
               "minimumInclusive" : true,
-              "observable" : "landcover:SnowIceFraction",
+              "observable" : "land:SnowIceFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -2502,7 +2502,7 @@
             "windowLength" : 12
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2515,7 +2515,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMTYiXQ" : {
-          "composition" : "landcover:ArealCoverage(landcover:ExposedMineral)",
+          "composition" : "land:ArealCoverage(land:ExposedMineral)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -2523,7 +2523,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.6,
               "minimumInclusive" : true,
-              "observable" : "landcover:BarrenFraction",
+              "observable" : "land:BarrenFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -2537,7 +2537,7 @@
               "maximumInclusive" : false,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:VegetationFraction",
+              "observable" : "land:VegetationFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -2551,7 +2551,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2564,14 +2564,14 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMTciXQ" : {
-          "composition" : "landcover:ArealCoverage(landcover:SurfaceWater)",
+          "composition" : "land:ArealCoverage(land:SurfaceWater)",
           "criteria" : {
             "kind" : "constraint",
             "maximum" : null,
             "maximumInclusive" : false,
             "minimum" : 0.6,
             "minimumInclusive" : true,
-            "observable" : "landcover:PermanentWaterFraction",
+            "observable" : "land:PermanentWaterFraction",
             "participant" : "patch",
             "support" : {
               "aggregation" : "area-fraction",
@@ -2581,7 +2581,7 @@
             "unit" : "1"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2594,7 +2594,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMiJd" : {
-          "composition" : "landcover:DominantCover(landcover:EvergreenBroadleafTree)",
+          "composition" : "land:DominantCover(land:EvergreenBroadleafTree)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -2602,7 +2602,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.6,
               "minimumInclusive" : false,
-              "observable" : "landcover:TreeFraction",
+              "observable" : "land:TreeFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -2616,7 +2616,7 @@
               "maximumInclusive" : false,
               "minimum" : 2,
               "minimumInclusive" : false,
-              "observable" : "landcover:CanopyHeight",
+              "observable" : "land:CanopyHeight",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "tree-stratum-height",
@@ -2630,7 +2630,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2643,7 +2643,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMyJd" : {
-          "composition" : "landcover:DominantCover(landcover:DeciduousNeedleleafTree)",
+          "composition" : "land:DominantCover(land:DeciduousNeedleleafTree)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -2651,7 +2651,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.6,
               "minimumInclusive" : false,
-              "observable" : "landcover:TreeFraction",
+              "observable" : "land:TreeFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -2665,7 +2665,7 @@
               "maximumInclusive" : false,
               "minimum" : 2,
               "minimumInclusive" : false,
-              "observable" : "landcover:CanopyHeight",
+              "observable" : "land:CanopyHeight",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "tree-stratum-height",
@@ -2679,7 +2679,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2692,7 +2692,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiNCJd" : {
-          "composition" : "landcover:DominantCover(landcover:DeciduousBroadleafTree)",
+          "composition" : "land:DominantCover(land:DeciduousBroadleafTree)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -2700,7 +2700,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.6,
               "minimumInclusive" : false,
-              "observable" : "landcover:TreeFraction",
+              "observable" : "land:TreeFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -2714,7 +2714,7 @@
               "maximumInclusive" : false,
               "minimum" : 2,
               "minimumInclusive" : false,
-              "observable" : "landcover:CanopyHeight",
+              "observable" : "land:CanopyHeight",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "tree-stratum-height",
@@ -2728,7 +2728,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2741,7 +2741,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiNSJd" : {
-          "composition" : "landcover:ArealCoverage(landcover:EvergreenTree,landcover:DeciduousTree)",
+          "composition" : "land:ArealCoverage(land:EvergreenTree,land:DeciduousTree)",
           "criteria" : {
             "children" : [ {
               "children" : [ {
@@ -2750,7 +2750,7 @@
                 "maximumInclusive" : false,
                 "minimum" : 0.6,
                 "minimumInclusive" : false,
-                "observable" : "landcover:TreeFraction",
+                "observable" : "land:TreeFraction",
                 "participant" : "patch",
                 "support" : {
                   "aggregation" : "area-fraction",
@@ -2764,7 +2764,7 @@
                 "maximumInclusive" : false,
                 "minimum" : 2,
                 "minimumInclusive" : false,
-                "observable" : "landcover:CanopyHeight",
+                "observable" : "land:CanopyHeight",
                 "participant" : "patch",
                 "support" : {
                   "aggregation" : "tree-stratum-height",
@@ -2782,7 +2782,7 @@
               "maximumInclusive" : true,
               "minimum" : 0.4,
               "minimumInclusive" : true,
-              "observable" : "landcover:EvergreenCrownShare",
+              "observable" : "land:EvergreenCrownShare",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "share-of-tree-canopy",
@@ -2796,7 +2796,7 @@
               "maximumInclusive" : true,
               "minimum" : 0.4,
               "minimumInclusive" : true,
-              "observable" : "landcover:DeciduousCrownShare",
+              "observable" : "land:DeciduousCrownShare",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "share-of-tree-canopy",
@@ -2810,7 +2810,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2823,7 +2823,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiNiJd" : {
-          "composition" : "landcover:DominantCover(landcover:Shrub)",
+          "composition" : "land:DominantCover(land:Shrub)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -2831,7 +2831,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.6,
               "minimumInclusive" : false,
-              "observable" : "landcover:ShrubFraction",
+              "observable" : "land:ShrubFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -2845,7 +2845,7 @@
               "maximumInclusive" : true,
               "minimum" : 1,
               "minimumInclusive" : true,
-              "observable" : "landcover:ShrubHeight",
+              "observable" : "land:ShrubHeight",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "shrub-stratum-height",
@@ -2859,7 +2859,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2872,7 +2872,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiNyJd" : {
-          "composition" : "landcover:DominantCover(landcover:Shrub)",
+          "composition" : "land:DominantCover(land:Shrub)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -2880,7 +2880,7 @@
               "maximumInclusive" : true,
               "minimum" : 0.1,
               "minimumInclusive" : true,
-              "observable" : "landcover:ShrubFraction",
+              "observable" : "land:ShrubFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -2894,7 +2894,7 @@
               "maximumInclusive" : true,
               "minimum" : 1,
               "minimumInclusive" : true,
-              "observable" : "landcover:ShrubHeight",
+              "observable" : "land:ShrubHeight",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "shrub-stratum-height",
@@ -2908,7 +2908,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2921,7 +2921,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiOCJd" : {
-          "composition" : "landcover:ArealCoverage(landcover:Tree)",
+          "composition" : "land:ArealCoverage(land:Tree)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -2929,7 +2929,7 @@
               "maximumInclusive" : true,
               "minimum" : 0.3,
               "minimumInclusive" : true,
-              "observable" : "landcover:TreeFraction",
+              "observable" : "land:TreeFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -2943,7 +2943,7 @@
               "maximumInclusive" : false,
               "minimum" : 2,
               "minimumInclusive" : false,
-              "observable" : "landcover:CanopyHeight",
+              "observable" : "land:CanopyHeight",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "tree-stratum-height",
@@ -2957,7 +2957,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -2970,7 +2970,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiOSJd" : {
-          "composition" : "landcover:ArealCoverage(landcover:Tree)",
+          "composition" : "land:ArealCoverage(land:Tree)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -2978,7 +2978,7 @@
               "maximumInclusive" : true,
               "minimum" : 0.1,
               "minimumInclusive" : true,
-              "observable" : "landcover:TreeFraction",
+              "observable" : "land:TreeFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -2992,7 +2992,7 @@
               "maximumInclusive" : false,
               "minimum" : 2,
               "minimumInclusive" : false,
-              "observable" : "landcover:CanopyHeight",
+              "observable" : "land:CanopyHeight",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "tree-stratum-height",
@@ -3006,7 +3006,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -3039,7 +3039,7 @@
       },
       "definitions" : {
         "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCI0MCJd" : {
-          "composition" : "landcover:ManagedParcels(landcover:AnnualCrop)",
+          "composition" : "land:ManagedParcels(land:AnnualCrop)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -3047,7 +3047,7 @@
               "maximumInclusive" : true,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:TimeToHarvestability",
+              "observable" : "land:TimeToHarvestability",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "planting-to-harvestability",
@@ -3058,7 +3058,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:GreenhouseCultivation",
+              "predicate" : "land:GreenhouseCultivation",
               "present" : false,
               "support" : {
                 "aggregation" : "patch-character",
@@ -3072,7 +3072,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -3085,12 +3085,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCI1MCJd" : {
-          "composition" : "landcover:DominantCover(landcover:BuiltStructure)",
+          "composition" : "land:DominantCover(land:BuiltStructure)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:UrbanGreenSpace",
+              "predicate" : "land:UrbanGreenSpace",
               "present" : false,
               "support" : {
                 "aggregation" : "patch-character",
@@ -3101,7 +3101,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:WasteDisposal",
+              "predicate" : "land:WasteDisposal",
               "present" : false,
               "support" : {
                 "aggregation" : "patch-character",
@@ -3112,7 +3112,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:MineralExtraction",
+              "predicate" : "land:MineralExtraction",
               "present" : false,
               "support" : {
                 "aggregation" : "patch-character",
@@ -3126,7 +3126,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -3139,14 +3139,14 @@
           "schemaVersion" : 2
         },
         "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCI2MCJd" : {
-          "composition" : "landcover:DominantCover(landcover:ExposedMineral)",
+          "composition" : "land:DominantCover(land:ExposedMineral)",
           "criteria" : {
             "kind" : "constraint",
             "maximum" : 0.1,
             "maximumInclusive" : true,
             "minimum" : null,
             "minimumInclusive" : false,
-            "observable" : "landcover:VegetationFraction",
+            "observable" : "land:VegetationFraction",
             "participant" : "patch",
             "support" : {
               "aggregation" : "annual-maximum-area-fraction",
@@ -3156,7 +3156,7 @@
             "unit" : "1"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -3169,11 +3169,11 @@
           "schemaVersion" : 2
         },
         "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCI3MCJd" : {
-          "composition" : "landcover:DominantCover(landcover:SnowOrIce)",
+          "composition" : "land:DominantCover(land:SnowOrIce)",
           "criteria" : {
             "kind" : "qualification",
             "participant" : "patch",
-            "predicate" : "landcover:Perennial",
+            "predicate" : "land:Perennial",
             "present" : true,
             "support" : {
               "aggregation" : "patch-character",
@@ -3183,7 +3183,7 @@
             "type" : "ATTRIBUTE"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -3196,7 +3196,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCI4MCJd" : {
-          "composition" : "landcover:ArealCoverage(landcover:SurfaceWater)",
+          "composition" : "land:ArealCoverage(land:SurfaceWater)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -3204,7 +3204,7 @@
               "maximumInclusive" : false,
               "minimum" : 9,
               "minimumInclusive" : false,
-              "observable" : "landcover:WaterBodyDuration",
+              "observable" : "land:WaterBodyDuration",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "total-water-body-time",
@@ -3218,7 +3218,7 @@
               "maximumInclusive" : false,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:FrozenWaterDuration",
+              "observable" : "land:FrozenWaterDuration",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "total-ice-covered-water-time",
@@ -3232,7 +3232,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -3245,7 +3245,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCI5MCJd" : {
-          "composition" : "landcover:DominantCover(landcover:NaturalHerb)",
+          "composition" : "land:DominantCover(land:NaturalHerb)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -3253,7 +3253,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.1,
               "minimumInclusive" : true,
-              "observable" : "landcover:NaturalHerbFraction",
+              "observable" : "land:NaturalHerbFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -3265,7 +3265,7 @@
               "children" : [ {
                 "kind" : "qualification",
                 "participant" : "patch",
-                "predicate" : "landcover:PermanentlyInundated",
+                "predicate" : "land:PermanentlyInundated",
                 "present" : true,
                 "support" : {
                   "aggregation" : "patch-character",
@@ -3276,7 +3276,7 @@
               }, {
                 "kind" : "qualification",
                 "participant" : "patch",
-                "predicate" : "landcover:RegularlyFlooded",
+                "predicate" : "land:RegularlyFlooded",
                 "present" : true,
                 "support" : {
                   "aggregation" : "patch-character",
@@ -3291,7 +3291,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:MangroveStand",
+              "predicate" : "land:MangroveStand",
               "present" : false,
               "support" : {
                 "aggregation" : "patch-character",
@@ -3305,7 +3305,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -3318,12 +3318,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCI5NSJd" : {
-          "composition" : "landcover:TidalAlternation(landcover:InundatedGround,landcover:ExposedGround)",
+          "composition" : "land:TidalAlternation(land:InundatedGround,land:ExposedGround)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:MangroveStand",
+              "predicate" : "land:MangroveStand",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -3334,7 +3334,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:ShelteredTropicalCoast",
+              "predicate" : "land:ShelteredTropicalCoast",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -3348,7 +3348,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -3361,7 +3361,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCIxMCJd" : {
-          "composition" : "landcover:DominantCover(landcover:Tree)",
+          "composition" : "land:DominantCover(land:Tree)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -3369,7 +3369,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.1,
               "minimumInclusive" : true,
-              "observable" : "landcover:TreeFraction",
+              "observable" : "land:TreeFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -3380,7 +3380,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:MangroveStand",
+              "predicate" : "land:MangroveStand",
               "present" : false,
               "support" : {
                 "aggregation" : "patch-character",
@@ -3394,7 +3394,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -3407,12 +3407,12 @@
           "schemaVersion" : 2
         },
         "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCIxMDAiXQ" : {
-          "composition" : "landcover:DominantCover(landcover:Cryptogam)",
+          "composition" : "land:DominantCover(land:Cryptogam)",
           "criteria" : {
             "children" : [ {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:MossCover",
+              "predicate" : "land:MossCover",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -3423,7 +3423,7 @@
             }, {
               "kind" : "qualification",
               "participant" : "patch",
-              "predicate" : "landcover:LichenCover",
+              "predicate" : "land:LichenCover",
               "present" : true,
               "support" : {
                 "aggregation" : "patch-character",
@@ -3437,7 +3437,7 @@
             "operator" : "ANY"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -3450,7 +3450,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCIyMCJd" : {
-          "composition" : "landcover:DominantCover(landcover:NaturalShrub)",
+          "composition" : "land:DominantCover(land:NaturalShrub)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -3458,7 +3458,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.1,
               "minimumInclusive" : true,
-              "observable" : "landcover:NaturalShrubFraction",
+              "observable" : "land:NaturalShrubFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -3472,7 +3472,7 @@
               "maximumInclusive" : false,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:ShrubHeight",
+              "observable" : "land:ShrubHeight",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "shrub-stratum-height",
@@ -3486,7 +3486,7 @@
               "maximumInclusive" : false,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:TreeFraction",
+              "observable" : "land:TreeFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -3500,7 +3500,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
@@ -3513,7 +3513,7 @@
           "schemaVersion" : 2
         },
         "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCIzMCJd" : {
-          "composition" : "landcover:DominantCover(landcover:NaturalHerb)",
+          "composition" : "land:DominantCover(land:NaturalHerb)",
           "criteria" : {
             "children" : [ {
               "kind" : "constraint",
@@ -3521,7 +3521,7 @@
               "maximumInclusive" : false,
               "minimum" : 0.1,
               "minimumInclusive" : true,
-              "observable" : "landcover:NaturalHerbFraction",
+              "observable" : "land:NaturalHerbFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -3535,7 +3535,7 @@
               "maximumInclusive" : false,
               "minimum" : null,
               "minimumInclusive" : false,
-              "observable" : "landcover:WoodyFraction",
+              "observable" : "land:WoodyFraction",
               "participant" : "patch",
               "support" : {
                 "aggregation" : "area-fraction",
@@ -3549,7 +3549,7 @@
             "operator" : "ALL"
           },
           "participants" : [ {
-            "bearer" : "landcover:CoverPatch",
+            "bearer" : "land:CoverPatch",
             "id" : "patch",
             "path" : [ ]
           } ],
