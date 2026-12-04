@@ -1,4 +1,12 @@
 {
-  "codelists": {},
-  "format": 1
+  "format" : 1,
+  "codelists" : {
+    "agriculture.crops" : {
+      "listId" : "agriculture.crops",
+      "providerDeclared" : false,
+      "acceptsProposals" : true,
+      "entries" : { },
+      "proposalKey" : "agriculture.crops#9fb33610-b686-43fa-a4f1-c917eda2b7a1"
+    }
+  }
 }
