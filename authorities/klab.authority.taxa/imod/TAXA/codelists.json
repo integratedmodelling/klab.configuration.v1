@@ -1,17 +1,19 @@
 {
-  "codelists": {
-    "taxonomy.genera": {
-      "acceptsProposals": true,
-      "entries": {},
-      "listId": "genera",
-      "providerDeclared": true
+  "format" : 1,
+  "codelists" : {
+    "taxonomy.genera" : {
+      "listId" : "genera",
+      "providerDeclared" : true,
+      "acceptsProposals" : true,
+      "entries" : { }
     },
-    "taxonomy.species": {
-      "acceptsProposals": true,
-      "entries": {},
-      "listId": "species",
-      "providerDeclared": true
+    "taxonomy.species" : {
+      "listId" : "species",
+      "providerDeclared" : true,
+      "acceptsProposals" : true,
+      "entries" : {
+        "EuropeanBeech" : "3DSK5"
+      }
     }
-  },
-  "format": 1
+  }
 }
