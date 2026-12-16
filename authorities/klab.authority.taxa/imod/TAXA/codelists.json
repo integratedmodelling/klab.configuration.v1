@@ -5,7 +5,9 @@
       "listId" : "genera",
       "providerDeclared" : true,
       "acceptsProposals" : true,
-      "entries" : { }
+      "entries" : {
+        "Pinus" : "C84WJ"
+      }
     },
     "taxonomy.species" : {
       "listId" : "species",
