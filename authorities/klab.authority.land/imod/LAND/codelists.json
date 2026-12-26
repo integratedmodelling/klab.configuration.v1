@@ -302,87 +302,6 @@
           },
           "schemaVersion" : 2
         },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTIzIl0" : {
-          "composition" : "land:ArealCoverage(land:TransportInfrastructure)",
-          "criteria" : {
-            "kind" : "qualification",
-            "participant" : "patch",
-            "predicate" : "land:WaterTransport",
-            "present" : true,
-            "support" : {
-              "aggregation" : "patch-character",
-              "space" : "reference-patch",
-              "time" : "reference-year"
-            },
-            "type" : "ATTRIBUTE"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-123.html",
-            "sourceCode" : "123"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTMxIl0" : {
-          "composition" : "land:ExcavatedCoverage(land:EarthMaterial)",
-          "criteria" : {
-            "kind" : "qualification",
-            "participant" : "patch",
-            "predicate" : "land:MineralExtraction",
-            "present" : true,
-            "support" : {
-              "aggregation" : "patch-character",
-              "space" : "reference-patch",
-              "time" : "reference-year"
-            },
-            "type" : "ATTRIBUTE"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-131.html",
-            "sourceCode" : "131"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTMyIl0" : {
-          "composition" : "land:DepositedCoverage(land:DiscardedMaterial)",
-          "criteria" : {
-            "kind" : "qualification",
-            "participant" : "patch",
-            "predicate" : "land:WasteDisposal",
-            "present" : true,
-            "support" : {
-              "aggregation" : "patch-character",
-              "space" : "reference-patch",
-              "time" : "reference-year"
-            },
-            "type" : "ATTRIBUTE"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-132.html",
-            "sourceCode" : "132"
-          },
-          "schemaVersion" : 2
-        },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTMzIl0" : {
           "composition" : "land:ChangingCoverage(land:ArtificialSurface)",
           "criteria" : {
@@ -407,33 +326,6 @@
             "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
             "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-133.html",
             "sourceCode" : "133"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMTQxIl0" : {
-          "composition" : "land:DominantCover(land:Vegetation)",
-          "criteria" : {
-            "kind" : "qualification",
-            "participant" : "patch",
-            "predicate" : "land:UrbanGreenSpace",
-            "present" : true,
-            "support" : {
-              "aggregation" : "patch-character",
-              "space" : "reference-patch",
-              "time" : "reference-year"
-            },
-            "type" : "ATTRIBUTE"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-141.html",
-            "sourceCode" : "141"
           },
           "schemaVersion" : 2
         },
@@ -477,263 +369,6 @@
             "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
             "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-142.html",
             "sourceCode" : "142"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjExIl0" : {
-          "composition" : "land:ManagedParcels(land:ArableLand)",
-          "criteria" : {
-            "kind" : "qualification",
-            "participant" : "patch",
-            "predicate" : "land:RainfedCultivation",
-            "present" : true,
-            "support" : {
-              "aggregation" : "patch-character",
-              "space" : "reference-patch",
-              "time" : "reference-year"
-            },
-            "type" : "ATTRIBUTE"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-211.html",
-            "sourceCode" : "211"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjEyIl0" : {
-          "composition" : "land:ManagedParcels(land:ArableLand)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "qualification",
-              "participant" : "patch",
-              "predicate" : "land:RegularIrrigation",
-              "present" : true,
-              "support" : {
-                "aggregation" : "patch-character",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "type" : "ATTRIBUTE"
-            }, {
-              "kind" : "qualification",
-              "participant" : "patch",
-              "predicate" : "land:FixedIrrigationWorks",
-              "present" : true,
-              "support" : {
-                "aggregation" : "patch-character",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "type" : "ATTRIBUTE"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-212.html",
-            "sourceCode" : "212"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjEzIl0" : {
-          "composition" : "land:SeasonalAlternation(land:InundatedGround,land:ExposedGround)",
-          "criteria" : {
-            "kind" : "qualification",
-            "participant" : "patch",
-            "predicate" : "land:PaddyRiceCultivation",
-            "present" : true,
-            "support" : {
-              "aggregation" : "patch-character",
-              "space" : "reference-patch",
-              "time" : "reference-year"
-            },
-            "type" : "ATTRIBUTE"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-213.html",
-            "sourceCode" : "213"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjIxIl0" : {
-          "composition" : "land:PlantedStand(land:Grapevine)",
-          "criteria" : {
-            "kind" : "constraint",
-            "maximum" : null,
-            "maximumInclusive" : false,
-            "minimum" : 0.5,
-            "minimumInclusive" : false,
-            "observable" : "land:VineParcelFraction",
-            "participant" : "patch",
-            "support" : {
-              "aggregation" : "area-fraction",
-              "space" : "reference-patch",
-              "time" : "reference-year"
-            },
-            "unit" : "1"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-221.html",
-            "sourceCode" : "221"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjIyIl0" : {
-          "composition" : "land:PlantedStand(land:FruitCrop)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "qualification",
-              "participant" : "patch",
-              "predicate" : "land:FruitProduction",
-              "present" : true,
-              "support" : {
-                "aggregation" : "patch-character",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "type" : "ATTRIBUTE"
-            }, {
-              "kind" : "constraint",
-              "maximum" : null,
-              "maximumInclusive" : false,
-              "minimum" : 0.5,
-              "minimumInclusive" : true,
-              "observable" : "land:FruitParcelFraction",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "area-fraction",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-222.html",
-            "sourceCode" : "222"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjIzIl0" : {
-          "composition" : "land:PlantedStand(land:CultivatedOlive)",
-          "criteria" : {
-            "kind" : "constraint",
-            "maximum" : null,
-            "maximumInclusive" : false,
-            "minimum" : 0.5,
-            "minimumInclusive" : false,
-            "observable" : "land:OliveParcelFraction",
-            "participant" : "patch",
-            "support" : {
-              "aggregation" : "area-fraction",
-              "space" : "reference-patch",
-              "time" : "reference-year"
-            },
-            "unit" : "1"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-223.html",
-            "sourceCode" : "223"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMjMxIl0" : {
-          "composition" : "land:PersistentCoverage(land:Graminoid)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "qualification",
-              "participant" : "patch",
-              "predicate" : "land:GrazingUse",
-              "present" : true,
-              "support" : {
-                "aggregation" : "patch-character",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "type" : "ATTRIBUTE"
-            }, {
-              "kind" : "qualification",
-              "participant" : "patch",
-              "predicate" : "land:ForageMowing",
-              "present" : true,
-              "support" : {
-                "aggregation" : "patch-character",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "type" : "ATTRIBUTE"
-            }, {
-              "kind" : "qualification",
-              "participant" : "patch",
-              "predicate" : "land:StrongHumanDisturbance",
-              "present" : true,
-              "support" : {
-                "aggregation" : "patch-character",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "type" : "ATTRIBUTE"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ANY"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-231.html",
-            "sourceCode" : "231"
           },
           "schemaVersion" : 2
         },
@@ -1145,372 +780,6 @@
           },
           "schemaVersion" : 2
         },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzExIl0" : {
-          "composition" : "land:DominantCover(land:BroadleavedTree)",
-          "criteria" : {
-            "children" : [ {
-              "children" : [ {
-                "children" : [ {
-                  "kind" : "constraint",
-                  "maximum" : null,
-                  "maximumInclusive" : false,
-                  "minimum" : 0.3,
-                  "minimumInclusive" : false,
-                  "observable" : "land:TreeFraction",
-                  "participant" : "patch",
-                  "support" : {
-                    "aggregation" : "area-fraction",
-                    "space" : "reference-patch",
-                    "time" : "reference-year"
-                  },
-                  "unit" : "1"
-                }, {
-                  "children" : [ {
-                    "kind" : "qualification",
-                    "participant" : "patch",
-                    "predicate" : "land:Plantation",
-                    "present" : true,
-                    "support" : {
-                      "aggregation" : "patch-character",
-                      "space" : "reference-patch",
-                      "time" : "reference-year"
-                    },
-                    "type" : "ATTRIBUTE"
-                  }, {
-                    "kind" : "constraint",
-                    "maximum" : null,
-                    "maximumInclusive" : false,
-                    "minimum" : 500.0,
-                    "minimumInclusive" : true,
-                    "observable" : "land:TreeStemDensity",
-                    "participant" : "patch",
-                    "support" : {
-                      "aggregation" : "stems-per-area",
-                      "space" : "reference-patch",
-                      "time" : "reference-year"
-                    },
-                    "unit" : "ha^-1"
-                  } ],
-                  "kind" : "group",
-                  "minimum" : 0,
-                  "operator" : "ALL"
-                } ],
-                "kind" : "group",
-                "minimum" : 0,
-                "operator" : "ANY"
-              }, {
-                "kind" : "constraint",
-                "maximum" : null,
-                "maximumInclusive" : false,
-                "minimum" : 5,
-                "minimumInclusive" : true,
-                "observable" : "land:CanopyHeight",
-                "participant" : "patch",
-                "support" : {
-                  "aggregation" : "tree-stratum-height",
-                  "space" : "reference-patch",
-                  "time" : "reference-year"
-                },
-                "unit" : "m"
-              } ],
-              "kind" : "group",
-              "minimum" : 0,
-              "operator" : "ALL"
-            }, {
-              "kind" : "constraint",
-              "maximum" : null,
-              "maximumInclusive" : false,
-              "minimum" : 0.75,
-              "minimumInclusive" : false,
-              "observable" : "land:BroadleafCrownShare",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "share-of-tree-canopy",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-311.html",
-            "sourceCode" : "311"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzEyIl0" : {
-          "composition" : "land:DominantCover(land:ConiferTree)",
-          "criteria" : {
-            "children" : [ {
-              "children" : [ {
-                "children" : [ {
-                  "kind" : "constraint",
-                  "maximum" : null,
-                  "maximumInclusive" : false,
-                  "minimum" : 0.3,
-                  "minimumInclusive" : false,
-                  "observable" : "land:TreeFraction",
-                  "participant" : "patch",
-                  "support" : {
-                    "aggregation" : "area-fraction",
-                    "space" : "reference-patch",
-                    "time" : "reference-year"
-                  },
-                  "unit" : "1"
-                }, {
-                  "children" : [ {
-                    "kind" : "qualification",
-                    "participant" : "patch",
-                    "predicate" : "land:Plantation",
-                    "present" : true,
-                    "support" : {
-                      "aggregation" : "patch-character",
-                      "space" : "reference-patch",
-                      "time" : "reference-year"
-                    },
-                    "type" : "ATTRIBUTE"
-                  }, {
-                    "kind" : "constraint",
-                    "maximum" : null,
-                    "maximumInclusive" : false,
-                    "minimum" : 500.0,
-                    "minimumInclusive" : true,
-                    "observable" : "land:TreeStemDensity",
-                    "participant" : "patch",
-                    "support" : {
-                      "aggregation" : "stems-per-area",
-                      "space" : "reference-patch",
-                      "time" : "reference-year"
-                    },
-                    "unit" : "ha^-1"
-                  } ],
-                  "kind" : "group",
-                  "minimum" : 0,
-                  "operator" : "ALL"
-                } ],
-                "kind" : "group",
-                "minimum" : 0,
-                "operator" : "ANY"
-              }, {
-                "kind" : "constraint",
-                "maximum" : null,
-                "maximumInclusive" : false,
-                "minimum" : 5,
-                "minimumInclusive" : true,
-                "observable" : "land:CanopyHeight",
-                "participant" : "patch",
-                "support" : {
-                  "aggregation" : "tree-stratum-height",
-                  "space" : "reference-patch",
-                  "time" : "reference-year"
-                },
-                "unit" : "m"
-              } ],
-              "kind" : "group",
-              "minimum" : 0,
-              "operator" : "ALL"
-            }, {
-              "kind" : "constraint",
-              "maximum" : null,
-              "maximumInclusive" : false,
-              "minimum" : 0.75,
-              "minimumInclusive" : false,
-              "observable" : "land:ConiferCrownShare",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "share-of-tree-canopy",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-312.html",
-            "sourceCode" : "312"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzEzIl0" : {
-          "composition" : "land:ArealCoverage(land:BroadleavedTree,land:ConiferTree)",
-          "criteria" : {
-            "children" : [ {
-              "children" : [ {
-                "children" : [ {
-                  "kind" : "constraint",
-                  "maximum" : null,
-                  "maximumInclusive" : false,
-                  "minimum" : 0.3,
-                  "minimumInclusive" : false,
-                  "observable" : "land:TreeFraction",
-                  "participant" : "patch",
-                  "support" : {
-                    "aggregation" : "area-fraction",
-                    "space" : "reference-patch",
-                    "time" : "reference-year"
-                  },
-                  "unit" : "1"
-                }, {
-                  "children" : [ {
-                    "kind" : "qualification",
-                    "participant" : "patch",
-                    "predicate" : "land:Plantation",
-                    "present" : true,
-                    "support" : {
-                      "aggregation" : "patch-character",
-                      "space" : "reference-patch",
-                      "time" : "reference-year"
-                    },
-                    "type" : "ATTRIBUTE"
-                  }, {
-                    "kind" : "constraint",
-                    "maximum" : null,
-                    "maximumInclusive" : false,
-                    "minimum" : 500.0,
-                    "minimumInclusive" : true,
-                    "observable" : "land:TreeStemDensity",
-                    "participant" : "patch",
-                    "support" : {
-                      "aggregation" : "stems-per-area",
-                      "space" : "reference-patch",
-                      "time" : "reference-year"
-                    },
-                    "unit" : "ha^-1"
-                  } ],
-                  "kind" : "group",
-                  "minimum" : 0,
-                  "operator" : "ALL"
-                } ],
-                "kind" : "group",
-                "minimum" : 0,
-                "operator" : "ANY"
-              }, {
-                "kind" : "constraint",
-                "maximum" : null,
-                "maximumInclusive" : false,
-                "minimum" : 5,
-                "minimumInclusive" : true,
-                "observable" : "land:CanopyHeight",
-                "participant" : "patch",
-                "support" : {
-                  "aggregation" : "tree-stratum-height",
-                  "space" : "reference-patch",
-                  "time" : "reference-year"
-                },
-                "unit" : "m"
-              } ],
-              "kind" : "group",
-              "minimum" : 0,
-              "operator" : "ALL"
-            }, {
-              "kind" : "constraint",
-              "maximum" : 0.75,
-              "maximumInclusive" : true,
-              "minimum" : 0.25,
-              "minimumInclusive" : true,
-              "observable" : "land:BroadleafCrownShare",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "share-of-tree-canopy",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            }, {
-              "kind" : "constraint",
-              "maximum" : 0.75,
-              "maximumInclusive" : true,
-              "minimum" : 0.25,
-              "minimumInclusive" : true,
-              "observable" : "land:ConiferCrownShare",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "share-of-tree-canopy",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-313.html",
-            "sourceCode" : "313"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzI0Il0" : {
-          "composition" : "land:ChangingCoverage(land:WoodyVegetation)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "qualification",
-              "participant" : "patch",
-              "predicate" : "land:WoodlandRecovery",
-              "present" : true,
-              "support" : {
-                "aggregation" : "patch-character",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "type" : "ATTRIBUTE"
-            }, {
-              "kind" : "qualification",
-              "participant" : "patch",
-              "predicate" : "land:WoodlandDegradation",
-              "present" : true,
-              "support" : {
-                "aggregation" : "patch-character",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "type" : "ATTRIBUTE"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ANY"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-324.html",
-            "sourceCode" : "324"
-          },
-          "schemaVersion" : 2
-        },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzIxIl0" : {
           "composition" : "land:DominantCover(land:NaturalHerb)",
           "criteria" : {
@@ -1579,106 +848,6 @@
             "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
             "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-321.html",
             "sourceCode" : "321"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzIyIl0" : {
-          "composition" : "land:ContinuousCoverage(land:DwarfShrub)",
-          "criteria" : {
-            "kind" : "qualification",
-            "participant" : "patch",
-            "predicate" : "land:ClimaxScrub",
-            "present" : true,
-            "support" : {
-              "aggregation" : "patch-character",
-              "space" : "reference-patch",
-              "time" : "reference-year"
-            },
-            "type" : "ATTRIBUTE"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-322.html",
-            "sourceCode" : "322"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzIzIl0" : {
-          "composition" : "land:DominantCover(land:SclerophyllousShrub)",
-          "criteria" : {
-            "kind" : "qualification",
-            "participant" : "patch",
-            "predicate" : "land:ClimaxScrub",
-            "present" : true,
-            "support" : {
-              "aggregation" : "patch-character",
-              "space" : "reference-patch",
-              "time" : "reference-year"
-            },
-            "type" : "ATTRIBUTE"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-323.html",
-            "sourceCode" : "323"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzM0Il0" : {
-          "composition" : "land:ChangingCoverage(land:WoodyVegetation)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "qualification",
-              "participant" : "patch",
-              "predicate" : "land:VisibleBurnScar",
-              "present" : true,
-              "support" : {
-                "aggregation" : "patch-character",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "type" : "ATTRIBUTE"
-            }, {
-              "kind" : "constraint",
-              "maximum" : 1,
-              "maximumInclusive" : true,
-              "minimum" : null,
-              "minimumInclusive" : false,
-              "observable" : "land:TimeSinceFire",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "time-since-last-fire",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "year"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-334.html",
-            "sourceCode" : "334"
           },
           "schemaVersion" : 2
         },
@@ -1820,52 +989,6 @@
             "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
             "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-332.html",
             "sourceCode" : "332"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiMzMzIl0" : {
-          "composition" : "land:DiscontinuousCoverage(land:Vegetation)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "constraint",
-              "maximum" : 0.5,
-              "maximumInclusive" : true,
-              "minimum" : 0.1,
-              "minimumInclusive" : true,
-              "observable" : "land:VegetationFraction",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "area-fraction",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            }, {
-              "kind" : "qualification",
-              "participant" : "patch",
-              "predicate" : "land:NaturallyExposedGround",
-              "present" : true,
-              "support" : {
-                "aggregation" : "patch-character",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "type" : "ATTRIBUTE"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-333.html",
-            "sourceCode" : "333"
           },
           "schemaVersion" : 2
         },
@@ -2020,63 +1143,6 @@
           },
           "schemaVersion" : 2
         },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiNDIzIl0" : {
-          "composition" : "land:TidalAlternation(land:InundatedGround,land:ExposedGround)",
-          "criteria" : {
-            "kind" : "qualification",
-            "participant" : "patch",
-            "predicate" : "land:IntertidalFlat",
-            "present" : true,
-            "support" : {
-              "aggregation" : "patch-character",
-              "space" : "reference-patch",
-              "time" : "reference-year"
-            },
-            "type" : "ATTRIBUTE"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-423.html",
-            "sourceCode" : "423"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiNTExIl0" : {
-          "composition" : "land:LinearChannel(land:FlowingWater)",
-          "criteria" : {
-            "kind" : "constraint",
-            "maximum" : null,
-            "maximumInclusive" : false,
-            "minimum" : 100.0,
-            "minimumInclusive" : true,
-            "observable" : "land:MappedCorridorWidth",
-            "participant" : "patch",
-            "support" : {
-              "aggregation" : "mapped-corridor-width",
-              "space" : "reference-patch",
-              "time" : "reference-year"
-            },
-            "unit" : "m"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-511.html",
-            "sourceCode" : "511"
-          },
-          "schemaVersion" : 2
-        },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiNTEyIl0" : {
           "composition" : "land:ArealCoverage(land:StandingWater)",
           "criteria" : {
@@ -2147,33 +1213,6 @@
           },
           "schemaVersion" : 2
         },
-        "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiNTIyIl0" : {
-          "composition" : "land:TidalChannel(land:FlowingWater)",
-          "criteria" : {
-            "kind" : "qualification",
-            "participant" : "patch",
-            "predicate" : "land:RiverMouth",
-            "present" : true,
-            "support" : {
-              "aggregation" : "patch-character",
-              "space" : "reference-patch",
-              "time" : "reference-year"
-            },
-            "type" : "ATTRIBUTE"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://land.copernicus.eu/content/corine-land-cover-nomenclature-guidelines/html/index-clc-522.html",
-            "sourceCode" : "522"
-          },
-          "schemaVersion" : 2
-        },
         "entry1:WyJjb3JpbmVfMjAxOF9ydWxlc192MSIsInByb3RvdHlwZS0xIiwiQ0xDIDE5OTDigJMyMDE4IG5vbWVuY2xhdHVyZSwgaWxsdXN0cmF0ZWQgZ3VpZGVsaW5lcyB2MTAgKDIwMTkpIiwiNTIzIl0" : {
           "composition" : "land:ArealCoverage(land:MarineWater)",
           "criteria" : {
@@ -2203,6 +1242,61 @@
         }
       }
     },
+    "land.dependencies" : {
+      "listId" : "land_dependencies_v1",
+      "providerDeclared" : true,
+      "acceptsProposals" : false,
+      "entries" : {
+        "AgriculturalMosaic" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkFncmljdWx0dXJhbE1vc2FpYyJd",
+        "ArtificialChange" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkFydGlmaWNpYWxDaGFuZ2UiXQ",
+        "ArtificialSurface" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkFydGlmaWNpYWxTdXJmYWNlIl0",
+        "BarrierEnclosedWater" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkJhcnJpZXJFbmNsb3NlZFdhdGVyIl0",
+        "BroadleavedTrees" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkJyb2FkbGVhdmVkVHJlZXMiXQ",
+        "ConiferTrees" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkNvbmlmZXJUcmVlcyJd",
+        "CropParcels" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkNyb3BQYXJjZWxzIl0",
+        "Cropland" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkNyb3BsYW5kIl0",
+        "Cryptogams" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkNyeXB0b2dhbXMiXQ",
+        "DenseTallTrees" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkRlbnNlVGFsbFRyZWVzIl0",
+        "DominantTrees" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkRvbWluYW50VHJlZXMiXQ",
+        "ExposedMineral" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkV4cG9zZWRNaW5lcmFsIl0",
+        "FarmAndNaturalMosaic" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkZhcm1BbmROYXR1cmFsTW9zYWljIl0",
+        "FloodExposureCycle" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkZsb29kRXhwb3N1cmVDeWNsZSJd",
+        "Graminoids" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkdyYW1pbm9pZHMiXQ",
+        "HerbaceousCover" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkhlcmJhY2VvdXNDb3ZlciJd",
+        "ImpoundedWater" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkltcG91bmRlZFdhdGVyIl0",
+        "LowVegetationMineral" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIkxvd1ZlZ2V0YXRpb25NaW5lcmFsIl0",
+        "MaterialCut" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIk1hdGVyaWFsQ3V0Il0",
+        "MixedCropParcel" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIk1peGVkQ3JvcFBhcmNlbCJd",
+        "NaturalHerbs" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIk5hdHVyYWxIZXJicyJd",
+        "NaturalShrubs" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIk5hdHVyYWxTaHJ1YnMiXQ",
+        "NaturalVegetation" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIk5hdHVyYWxWZWdldGF0aW9uIl0",
+        "Peat" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlBlYXQiXQ",
+        "PerennialCropParcels" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlBlcmVubmlhbENyb3BQYXJjZWxzIl0",
+        "PerennialSnowOrIce" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlBlcmVubmlhbFNub3dPckljZSJd",
+        "PermanentInundation" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlBlcm1hbmVudEludW5kYXRpb24iXQ",
+        "PersistentWaterBody" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlBlcnNpc3RlbnRXYXRlckJvZHkiXQ",
+        "RecreationSite" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlJlY3JlYXRpb25TaXRlIl0",
+        "ResidentialSealing" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlJlc2lkZW50aWFsU2VhbGluZyJd",
+        "SaltTolerantVegetation" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlNhbHRUb2xlcmFudFZlZ2V0YXRpb24iXQ",
+        "SealedSurface" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlNlYWxlZFN1cmZhY2UiXQ",
+        "Shrubs" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlNocnVicyJd",
+        "SnowOrIce" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlNub3dPckljZSJd",
+        "Structures" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlN0cnVjdHVyZXMiXQ",
+        "SurfaceWater" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlN1cmZhY2VXYXRlciJd",
+        "TidalExposureCycle" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlRpZGFsRXhwb3N1cmVDeWNsZSJd",
+        "TransportNetwork" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlRyYW5zcG9ydE5ldHdvcmsiXQ",
+        "Trees" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlRyZWVzIl0",
+        "TreesAboveFarms" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlRyZWVzQWJvdmVGYXJtcyJd",
+        "TreesAtLeast10" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlRyZWVzQXRMZWFzdDEwIl0",
+        "Vegetation" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIlZlZ2V0YXRpb24iXQ",
+        "WasteAccumulation" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIldhc3RlQWNjdW11bGF0aW9uIl0",
+        "WaterChannel" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIldhdGVyQ2hhbm5lbCJd",
+        "WetGround" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIldldEdyb3VuZCJd",
+        "WetHerbaceousCover" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIldldEhlcmJhY2VvdXNDb3ZlciJd",
+        "WoodyChange" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIldvb2R5Q2hhbmdlIl0",
+        "WoodyCover" : "entry1:WyJsYW5kX2RlcGVuZGVuY2llc192MSIsImRyYWZ0LTEiLCJMQU5EIHNoYXJlZCBkZXBlbmRlbmNpZXMgMSIsIldvb2R5Q292ZXIiXQ"
+      }
+    },
     "land.modis.rules" : {
       "listId" : "igbp_modis61_rules_v1",
       "providerDeclared" : true,
@@ -2227,55 +1321,6 @@
         "WoodySavanna" : "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiOCJd"
       },
       "definitions" : {
-        "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMSJd" : {
-          "composition" : "land:DominantCover(land:EvergreenNeedleleafTree)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "constraint",
-              "maximum" : null,
-              "maximumInclusive" : false,
-              "minimum" : 0.6,
-              "minimumInclusive" : false,
-              "observable" : "land:TreeFraction",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "area-fraction",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            }, {
-              "kind" : "constraint",
-              "maximum" : null,
-              "maximumInclusive" : false,
-              "minimum" : 2,
-              "minimumInclusive" : false,
-              "observable" : "land:CanopyHeight",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "tree-stratum-height",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "m"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://lpdaac.usgs.gov/documents/1409/MCD12_User_Guide_V61.pdf#page=9",
-            "sourceCode" : "1"
-          },
-          "schemaVersion" : 2
-        },
         "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMTAiXQ" : {
           "composition" : "land:DominantCover(land:AnnualHerb)",
           "criteria" : {
@@ -2303,66 +1348,6 @@
             "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
             "source" : "https://lpdaac.usgs.gov/documents/1409/MCD12_User_Guide_V61.pdf#page=9",
             "sourceCode" : "10"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMTEiXQ" : {
-          "composition" : "land:ArealCoverage(land:SurfaceWater,land:Vegetation)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "qualification",
-              "participant" : "patch",
-              "predicate" : "land:PermanentlyInundated",
-              "present" : true,
-              "support" : {
-                "aggregation" : "patch-character",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "type" : "ATTRIBUTE"
-            }, {
-              "kind" : "constraint",
-              "maximum" : 0.6,
-              "maximumInclusive" : true,
-              "minimum" : 0.3,
-              "minimumInclusive" : true,
-              "observable" : "land:WaterFraction",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "area-fraction",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            }, {
-              "kind" : "constraint",
-              "maximum" : null,
-              "maximumInclusive" : false,
-              "minimum" : 0.1,
-              "minimumInclusive" : false,
-              "observable" : "land:VegetationFraction",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "area-fraction",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://lpdaac.usgs.gov/documents/1409/MCD12_User_Guide_V61.pdf#page=9",
-            "sourceCode" : "11"
           },
           "schemaVersion" : 2
         },
@@ -2423,52 +1408,6 @@
             "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
             "source" : "https://lpdaac.usgs.gov/documents/1409/MCD12_User_Guide_V61.pdf#page=9",
             "sourceCode" : "13"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMTQiXQ" : {
-          "composition" : "land:ParcelMosaic(land:Cropland,land:NaturalVegetation)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "constraint",
-              "maximum" : 0.6,
-              "maximumInclusive" : true,
-              "minimum" : 0.4,
-              "minimumInclusive" : true,
-              "observable" : "land:CroplandFraction",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "area-fraction",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            }, {
-              "kind" : "qualification",
-              "participant" : "patch",
-              "predicate" : "land:FineGrainedCultivation",
-              "present" : true,
-              "support" : {
-                "aggregation" : "patch-character",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "type" : "ATTRIBUTE"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://lpdaac.usgs.gov/documents/1409/MCD12_User_Guide_V61.pdf#page=9",
-            "sourceCode" : "14"
           },
           "schemaVersion" : 2
         },
@@ -2590,235 +1529,6 @@
             "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
             "source" : "https://lpdaac.usgs.gov/documents/1409/MCD12_User_Guide_V61.pdf#page=9",
             "sourceCode" : "17"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMiJd" : {
-          "composition" : "land:DominantCover(land:EvergreenBroadleafTree)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "constraint",
-              "maximum" : null,
-              "maximumInclusive" : false,
-              "minimum" : 0.6,
-              "minimumInclusive" : false,
-              "observable" : "land:TreeFraction",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "area-fraction",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            }, {
-              "kind" : "constraint",
-              "maximum" : null,
-              "maximumInclusive" : false,
-              "minimum" : 2,
-              "minimumInclusive" : false,
-              "observable" : "land:CanopyHeight",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "tree-stratum-height",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "m"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://lpdaac.usgs.gov/documents/1409/MCD12_User_Guide_V61.pdf#page=9",
-            "sourceCode" : "2"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiMyJd" : {
-          "composition" : "land:DominantCover(land:DeciduousNeedleleafTree)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "constraint",
-              "maximum" : null,
-              "maximumInclusive" : false,
-              "minimum" : 0.6,
-              "minimumInclusive" : false,
-              "observable" : "land:TreeFraction",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "area-fraction",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            }, {
-              "kind" : "constraint",
-              "maximum" : null,
-              "maximumInclusive" : false,
-              "minimum" : 2,
-              "minimumInclusive" : false,
-              "observable" : "land:CanopyHeight",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "tree-stratum-height",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "m"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://lpdaac.usgs.gov/documents/1409/MCD12_User_Guide_V61.pdf#page=9",
-            "sourceCode" : "3"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiNCJd" : {
-          "composition" : "land:DominantCover(land:DeciduousBroadleafTree)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "constraint",
-              "maximum" : null,
-              "maximumInclusive" : false,
-              "minimum" : 0.6,
-              "minimumInclusive" : false,
-              "observable" : "land:TreeFraction",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "area-fraction",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            }, {
-              "kind" : "constraint",
-              "maximum" : null,
-              "maximumInclusive" : false,
-              "minimum" : 2,
-              "minimumInclusive" : false,
-              "observable" : "land:CanopyHeight",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "tree-stratum-height",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "m"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://lpdaac.usgs.gov/documents/1409/MCD12_User_Guide_V61.pdf#page=9",
-            "sourceCode" : "4"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiNSJd" : {
-          "composition" : "land:ArealCoverage(land:EvergreenTree,land:DeciduousTree)",
-          "criteria" : {
-            "children" : [ {
-              "children" : [ {
-                "kind" : "constraint",
-                "maximum" : null,
-                "maximumInclusive" : false,
-                "minimum" : 0.6,
-                "minimumInclusive" : false,
-                "observable" : "land:TreeFraction",
-                "participant" : "patch",
-                "support" : {
-                  "aggregation" : "area-fraction",
-                  "space" : "reference-patch",
-                  "time" : "reference-year"
-                },
-                "unit" : "1"
-              }, {
-                "kind" : "constraint",
-                "maximum" : null,
-                "maximumInclusive" : false,
-                "minimum" : 2,
-                "minimumInclusive" : false,
-                "observable" : "land:CanopyHeight",
-                "participant" : "patch",
-                "support" : {
-                  "aggregation" : "tree-stratum-height",
-                  "space" : "reference-patch",
-                  "time" : "reference-year"
-                },
-                "unit" : "m"
-              } ],
-              "kind" : "group",
-              "minimum" : 0,
-              "operator" : "ALL"
-            }, {
-              "kind" : "constraint",
-              "maximum" : 0.6,
-              "maximumInclusive" : true,
-              "minimum" : 0.4,
-              "minimumInclusive" : true,
-              "observable" : "land:EvergreenCrownShare",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "share-of-tree-canopy",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            }, {
-              "kind" : "constraint",
-              "maximum" : 0.6,
-              "maximumInclusive" : true,
-              "minimum" : 0.4,
-              "minimumInclusive" : true,
-              "observable" : "land:DeciduousCrownShare",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "share-of-tree-canopy",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://lpdaac.usgs.gov/documents/1409/MCD12_User_Guide_V61.pdf#page=9",
-            "sourceCode" : "5"
           },
           "schemaVersion" : 2
         },
@@ -2968,56 +1678,34 @@
             "sourceCode" : "8"
           },
           "schemaVersion" : 2
-        },
-        "entry1:WyJpZ2JwX21vZGlzNjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIk1DRDEyUTEgQ29sbGVjdGlvbiA2LjEsIExDX1R5cGUxLCBUYWJsZSAzIiwiOSJd" : {
-          "composition" : "land:ArealCoverage(land:Tree)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "constraint",
-              "maximum" : 0.3,
-              "maximumInclusive" : true,
-              "minimum" : 0.1,
-              "minimumInclusive" : true,
-              "observable" : "land:TreeFraction",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "area-fraction",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            }, {
-              "kind" : "constraint",
-              "maximum" : null,
-              "maximumInclusive" : false,
-              "minimum" : 2,
-              "minimumInclusive" : false,
-              "observable" : "land:CanopyHeight",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "tree-stratum-height",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "m"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://lpdaac.usgs.gov/documents/1409/MCD12_User_Guide_V61.pdf#page=9",
-            "sourceCode" : "9"
-          },
-          "schemaVersion" : 2
         }
+      }
+    },
+    "land.nlcd.us" : {
+      "listId" : "nlcd_us_rules_v1",
+      "providerDeclared" : true,
+      "acceptsProposals" : false,
+      "entries" : {
+        "BarrenLand" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCIzMSJd",
+        "CultivatedCrops" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCI4MiJd",
+        "DeciduousForest" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCI0MSJd",
+        "DevelopedHighIntensity" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCIyNCJd",
+        "DevelopedLowIntensity" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCIyMiJd",
+        "DevelopedMediumIntensity" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCIyMyJd",
+        "DevelopedOpenSpace" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCIyMSJd",
+        "DwarfScrub" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCI1MSJd",
+        "EmergentHerbaceousWetlands" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCI5NSJd",
+        "EvergreenForest" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCI0MiJd",
+        "GrasslandHerbaceous" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCI3MSJd",
+        "Lichens" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCI3MyJd",
+        "MixedForest" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCI0MyJd",
+        "Moss" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCI3NCJd",
+        "OpenWater" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCIxMSJd",
+        "PastureHay" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCI4MSJd",
+        "PerennialIceSnow" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCIxMiJd",
+        "SedgeHerbaceous" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCI3MiJd",
+        "ShrubScrub" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCI1MiJd",
+        "WoodyWetlands" : "entry1:WyJubGNkX3VzX3J1bGVzX3YxIiwiMS4wLjAiLCJNUkxDIGxlZ2FjeSBOTENEIGNsYXNzIGxlZ2VuZCwgMjAgY29kZXMsIGFjY2Vzc2VkIDIwMjYtMTItMjYiLCI5MCJd"
       }
     },
     "land.worldcover.rules" : {
@@ -3038,52 +1726,6 @@
         "TreeCover" : "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCIxMCJd"
       },
       "definitions" : {
-        "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCI0MCJd" : {
-          "composition" : "land:ManagedParcels(land:AnnualCrop)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "constraint",
-              "maximum" : 12,
-              "maximumInclusive" : true,
-              "minimum" : null,
-              "minimumInclusive" : false,
-              "observable" : "land:TimeToHarvestability",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "planting-to-harvestability",
-                "space" : "reference-patch",
-                "time" : "crop-cycle"
-              },
-              "unit" : "month"
-            }, {
-              "kind" : "qualification",
-              "participant" : "patch",
-              "predicate" : "land:GreenhouseCultivation",
-              "present" : false,
-              "support" : {
-                "aggregation" : "patch-character",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "type" : "ATTRIBUTE"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://worldcover2021.esa.int/data/docs/WorldCover_PUM_V2.0.pdf#page=15",
-            "sourceCode" : "40"
-          },
-          "schemaVersion" : 2
-        },
         "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCI1MCJd" : {
           "composition" : "land:DominantCover(land:BuiltStructure)",
           "criteria" : {
@@ -3317,49 +1959,6 @@
           },
           "schemaVersion" : 2
         },
-        "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCI5NSJd" : {
-          "composition" : "land:TidalAlternation(land:InundatedGround,land:ExposedGround)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "qualification",
-              "participant" : "patch",
-              "predicate" : "land:MangroveStand",
-              "present" : true,
-              "support" : {
-                "aggregation" : "patch-character",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "type" : "ATTRIBUTE"
-            }, {
-              "kind" : "qualification",
-              "participant" : "patch",
-              "predicate" : "land:ShelteredTropicalCoast",
-              "present" : true,
-              "support" : {
-                "aggregation" : "patch-character",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "type" : "ATTRIBUTE"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://worldcover2021.esa.int/data/docs/WorldCover_PUM_V2.0.pdf#page=15",
-            "sourceCode" : "95"
-          },
-          "schemaVersion" : 2
-        },
         "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCIxMCJd" : {
           "composition" : "land:DominantCover(land:Tree)",
           "criteria" : {
@@ -3509,55 +2108,6 @@
             "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
             "source" : "https://worldcover2021.esa.int/data/docs/WorldCover_PUM_V2.0.pdf#page=15",
             "sourceCode" : "20"
-          },
-          "schemaVersion" : 2
-        },
-        "entry1:WyJ3b3JsZGNvdmVyXzIwMjFfcnVsZXNfdjEiLCJwcm90b3R5cGUtMSIsIldvcmxkQ292ZXIgMjAyMSB2MjAwLCBQcm9kdWN0IFVzZXIgTWFudWFsIHYyLjAsIFRhYmxlIDMiLCIzMCJd" : {
-          "composition" : "land:DominantCover(land:NaturalHerb)",
-          "criteria" : {
-            "children" : [ {
-              "kind" : "constraint",
-              "maximum" : null,
-              "maximumInclusive" : false,
-              "minimum" : 0.1,
-              "minimumInclusive" : true,
-              "observable" : "land:NaturalHerbFraction",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "area-fraction",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            }, {
-              "kind" : "constraint",
-              "maximum" : 0.1,
-              "maximumInclusive" : false,
-              "minimum" : null,
-              "minimumInclusive" : false,
-              "observable" : "land:WoodyFraction",
-              "participant" : "patch",
-              "support" : {
-                "aggregation" : "area-fraction",
-                "space" : "reference-patch",
-                "time" : "reference-year"
-              },
-              "unit" : "1"
-            } ],
-            "kind" : "group",
-            "minimum" : 0,
-            "operator" : "ALL"
-          },
-          "participants" : [ {
-            "bearer" : "land:CoverPatch",
-            "id" : "patch",
-            "path" : [ ]
-          } ],
-          "profiles" : [ ],
-          "provenance" : {
-            "note" : "Prototype interpretation. The entry notes record its scope and decisions.",
-            "source" : "https://worldcover2021.esa.int/data/docs/WorldCover_PUM_V2.0.pdf#page=15",
-            "sourceCode" : "30"
           },
           "schemaVersion" : 2
         }
